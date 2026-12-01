@@ -250,4 +250,11 @@ graph_m_set_fb_origin(
 	graph_point_t *pos
 	);
 
+uint32_t *
+graph_m_set_fb_mask(
+	graph_dma_chain_t *chain,
+	bool set,
+	bool use
+	);
+
 #endif /* _GRAPH__DMADRAW_H */

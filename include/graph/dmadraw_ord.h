@@ -270,4 +270,12 @@ graph_o_set_fb_origin(
 	graph_point_t *pos
 	);
 
+uint32_t *
+graph_o_set_fb_mask(
+	graph_dma_ord_chain_t *chain,
+	uint32_t z,
+	bool set,
+	bool use
+	);
+
 #endif /* _GRAPH__DMADRAW_ORD_H */

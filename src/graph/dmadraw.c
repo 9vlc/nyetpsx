@@ -527,3 +527,16 @@ graph_m_set_fb_origin(
 	return (ptr);
 }
 
+uint32_t *
+graph_m_set_fb_mask(
+	graph_dma_chain_t *chain,
+	bool set,
+	bool use
+	)
+{
+	uint32_t *ptr = graph_alloc_chain_packet(chain, 1);
+
+	ptr[0] = gp0_draw_mask(set, use);
+
+	return (ptr);
+}

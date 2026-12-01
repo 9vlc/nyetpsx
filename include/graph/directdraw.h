@@ -220,4 +220,10 @@ graph_d_set_fb_origin(
 	graph_point_t *pos
 	);
 
+void
+graph_d_set_fb_mask(
+	bool set,
+	bool use
+	);
+
 #endif /* _GRAPH__DIRECTDRAW_H */

@@ -448,3 +448,12 @@ graph_d_set_fb_origin(
 
 	GPU_GP0 = gp0_draw_origin(pos->x, pos->y);
 }
+
+void
+graph_d_set_fb_mask(
+	bool set,
+	bool use
+	)
+{
+	GPU_GP0 = gp0_draw_mask(set, use);
+}
